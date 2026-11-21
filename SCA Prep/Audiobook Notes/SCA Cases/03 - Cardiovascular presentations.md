@@ -36,7 +36,7 @@ Establish:
 - onset,
 - progression,
 - severity,
-- precipitating factors and
+- precipitating factors, and
 - associated symptoms.
 
 - Ask what the patient can do now compared with their usual level of function.
@@ -45,9 +45,9 @@ Establish:
 - Assess observations and pulse rate and rhythm.
 
 Relevant findings include:
-- a raised JVP,
+- Raised JVP,
 - peripheral oedema,
-- a displaced apex,
+- displaced apex,
 - murmurs,
 - additional heart sounds,
 - pulmonary crackles,
@@ -73,9 +73,9 @@ Depending on the presentation:
 - echocardiography,
 - ambulatory ECG monitoring or
 - specialist imaging
-
 may be needed.
-- A normal result from one test does not automatically exclude a cardiovascular cause.
+
+A normal result from one test does not automatically exclude a cardiovascular cause.
 ### Background and personal context
 Review:
 - previous MI,
@@ -88,10 +88,9 @@ Review:
 - known rhythm or structural heart problems.
 
 Review:
-- actual medicine use,
-- adverse effects and
-- interactions.
-- NSAIDs and steroids can contribute to cardiovascular problems; medicines causing tachycardia or affecting conduction may be relevant to palpitations.
+- actual medicine use, adverse effects and interactions.
+	- NSAIDs and steroids can contribute to cardiovascular problems; 
+	- medicines causing tachycardia or affecting conduction may be relevant to palpitations.
 
 - Ask about premature cardiovascular disease and sudden death in the family.
 
@@ -102,29 +101,30 @@ Explore:
 - diet,
 - weight and
 - stress
-
 with an explanation of their relevance.
+
 Work may involve:
 - exertion,
 - prolonged sitting,
-- professional driving or
+- professional driving, or
 - machinery.
-- Establish support, caring responsibilities and the effect of symptoms on daily activities.
-- Invite the patient's own explanation and fears, including a fear of sudden death or an expectation of a particular scan.
-## Primary prevention of cardiovascular disease
-- **Primary prevention:** reduces the likelihood of a first cardiovascular event.
 
-**Secondary prevention** applies after established atherosclerotic disease, such as:
-- MI,
-- angina,
-- stroke,
-- TIA or
-- peripheral arterial disease.
-- The recording groups these five together for teaching; cardiovascular disease is a broader term and is not limited to this list.
+Establish support, caring responsibilities and the effect of symptoms on daily activities.
+
+Invite the patient's own explanation and fears, including a fear of sudden death, or an expectation of a particular scan.
+## Primary prevention of cardiovascular disease
+**Primary prevention:** reduces the likelihood of a first cardiovascular event.
+
+**Secondary prevention** applies after established atherosclerotic disease. There are 5 of them
+1. MI, Angina,
+2. Stroke, TIA, 
+3. Peripheral arterial disease.
+
+The recording groups these five together for teaching; cardiovascular disease is a broader term and is not limited to this list.
 
 The source's explanation of atherosclerosis is:
 
-> Mister x, fatty deposit or plaque builds up inside arteries that leads to narrowing, and that leads to reduced blood flow. The reduced blood flow can lead to reduction in oxygen, and that can lead to the kind of symptoms that you were describing.
+> Mister X, fatty deposit or plaque builds up inside arteries that leads to narrowing, and that leads to reduced blood flow. The reduced blood flow can lead to reduction in oxygen, and that can lead to the kind of symptoms that you were describing.
 
 Separate factors that **cannot be changed**, such as:
 - age and
