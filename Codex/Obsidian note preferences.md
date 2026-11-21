@@ -1,10 +1,13 @@
 # Obsidian note preferences
 - Keep blank lines between prose paragraphs.
+- Put bullet lists directly beneath their introductory text, with no blank line between the lead-in and the first bullet. Keep consecutive items together without empty lines between them. Use blank lines only to separate genuinely distinct sections or prose paragraphs, not as padding around lists.
+- Use a medical textbook/reference-note layout rather than long narrative paragraphs. Use short lead-ins followed by bullets for enumerations, questions, differentials, investigations, treatment options and monitoring. Put separate clinical associations on separate labelled lines or bullets (for example, **Frothy sputum:** may accompany pulmonary oedema). Bold useful clinical labels and decision thresholds. Preserve qualifiers, clinical meaning, numbers and complete consultation phrases; do not make an association sound diagnostic just to shorten it. Apply this throughout an article, not only to its opening paragraphs.
 - Do not put blank lines immediately before or after Markdown headings. Start the section text directly on the next line; Obsidian supplies the visual spacing. The user explicitly dislikes the empty lines around headings.
 - Avoid unnecessary blank lines around video/source lists, tables of contents, callouts and references. Do not add decorative divider lines beneath headings.
 - Put one blank line before a table, and keep its header, separator and data rows together.
 - Keep separate callouts distinct when tightening spacing; do not merge them into one blockquote.
 - For SCA transcript notes, preserve the useful example consultation phrases and patient-facing explanations; do not reduce them to clinical summaries alone.
+- Present consultation examples beside the relevant teaching. Do not add a "Complete consultation language" introduction or "Complete original wording and phrases" boxes containing the raw transcript unless explicitly requested.
 - Consolidate related videos by topic, remove promotional material, flag genuine uncertainties with discussion callouts, and use image-review callouts with the video name, timestamp and spoken cue. Do not include JSON filenames or links in the notes.
 - Add `ai_created` to the YAML tags of AI-created notes and their indexes.
 - Preserve full spoken consultation examples from the transcripts and user-edited wording. Do not replace them with shortened, generic or invented scripts. Keep any uncertainty separate from the quoted example.
