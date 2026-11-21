@@ -18,7 +18,7 @@ The provider awarded 6/21. This is its educational checklist score, not an offic
 - [[Codex/attachments/2026-10-19 SCA nocturnal cough transcript.txt]] — unchanged copy of the supplied transcript; line references below refer to this copy.
 - [[Codex/attachments/2026-10-19 SCA nocturnal cough marksheet.txt]] — unchanged copy of the supplied marksheet.
 - Original uploads: [transcript](<C:/Users/abhin/.codex/attachments/8604fb96-bf5f-49fd-ba6e-22ff84f16a25/Pasted text.txt>), [marksheet](<C:/Users/abhin/.codex/attachments/e1c44759-02f4-470b-b504-312686182bbe/Pasted text.txt>).
-- Related notes: [[Codex/SCA current learning priorities]], [[sca/SCA mock exam framework]].
+- Related notes: [[Codex/SCA current learning priorities]], [[SCA mock exam framework]].
 
 ## Improvements already demonstrated
 - You involved Jacob directly at transcript line 52. This addresses a previous learning priority.

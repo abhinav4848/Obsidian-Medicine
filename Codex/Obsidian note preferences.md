@@ -1,6 +1,7 @@
 # Obsidian note preferences
 - Keep blank lines between prose paragraphs.
-- Avoid unnecessary blank lines around headings, video/source lists, tables of contents, callouts and references; Obsidian supplies their visual spacing.
+- Do not put blank lines immediately before or after Markdown headings. Start the section text directly on the next line; Obsidian supplies the visual spacing. The user explicitly dislikes the empty lines around headings.
+- Avoid unnecessary blank lines around video/source lists, tables of contents, callouts and references. Do not add decorative divider lines beneath headings.
 - Put one blank line before a table, and keep its header, separator and data rows together.
 - Keep separate callouts distinct when tightening spacing; do not merge them into one blockquote.
 - For SCA transcript notes, preserve the useful example consultation phrases and patient-facing explanations; do not reduce them to clinical summaries alone.

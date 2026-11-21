@@ -13,7 +13,7 @@ source: User-supplied mock consultation feedback
 ## Context
 Started on 19 October 2026 from supplied abdominal-pain mock feedback, described by the provider as a **bare pass (13/21)**. No transcript was supplied for that first case. Updated after reviewing the next mock's transcript and marksheet: an eight-year-old with nocturnal cough, scored **6/21** by the provider. These are provider practice scores, not official RCGP SCA results.
 
-Assessment framework: [[sca/SCA mock exam framework]].
+Assessment framework: [[SCA mock exam framework]].
 
 ## Latest review — nocturnal cough in an eight-year-old
 Detailed evidence and checked guidance: [[Codex/SCA review - nocturnal cough in an 8-year-old]]. Transcript and marksheet copies are linked there.
@@ -84,7 +84,7 @@ These improvements are demonstrated once and should be reinforced across future 
 The supplied feedback recognised targeted symptom history, attention to the effect on daily activities, recognition of a potentially serious cause, appropriate hospital escalation, acknowledgement of the parent's concern and agreement on a plan.
 
 ## How Codex should use this note
-- Read alongside [[sca/SCA mock exam framework]] when I request future consultation practice or feedback.
+- Read alongside [[SCA mock exam framework]] when I request future consultation practice or feedback.
 - Prioritise clear reasoning, accurate use of available findings and a practical management plan.
 - Assess these learning goals only when relevant to the scenario; do not make each one a compulsory scoring point.
 - In exam mode, keep these prompts out of the role-play and discuss them during feedback. In teaching mode, give targeted prompts if requested.
