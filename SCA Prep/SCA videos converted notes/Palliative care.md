@@ -12,7 +12,7 @@ source_videos: [50]
 - [[Palliative care#Advance care and CPR|Advance care and CPR]]
 - [[Palliative care#Example consultation phrases|Example consultation phrases]]
 ## Start with the person's current priority
-Palliative care can begin alongside active disease treatment; it is not synonymous with the last days of life. Clarify the illness, current phase, treatment plan and understanding. Ask “What is hardest at the moment?” and agree the priority rather than covering every end-of-life topic superficially.
+Palliative care can begin alongside active disease treatment; it is not synonymous with the last days of life. Clarify the illness, current phase, treatment plan and understanding. Ask *“What is hardest at the moment?”* and agree the priority rather than covering every end-of-life topic superficially.
 
 Explore physical symptoms, emotional/spiritual concerns and practical needs. Ask what information they want, whom they wish involved, preferred place of care and how these preferences may change. Discuss prognosis honestly within available evidence; do not invent a time estimate.
 ## Support and coordination
@@ -39,6 +39,6 @@ Introduce care-planning discussions sensitively when clinically relevant, checki
 > [!question] Discuss — local prescribing
 > Add your local anticipatory-medicine chart, syringe-pump support and out-of-hours contact route. These details determine the practical prescribing and administration plan.
 ## Example consultation phrases
-- **Today's priority:** “At this particular stage, is there anything worrying you or anything I could help you with?”
-- **Open a discussion about the end:** “You mentioned being worried about what might happen towards the end. Would you like to talk about that?” Follow the patient's cue and readiness.
+- **Today's priority:** *“At this particular stage, is there anything worrying you or anything I could help you with?”*
+- **Open a discussion about the end:** *“You mentioned being worried about what might happen towards the end. Would you like to talk about that?”* Follow the patient's cue and readiness.
 - For difficult prognosis questions, use the acknowledge → honest answer → next-step wording in [[02 - Consultation settings and challenging scenarios#Questions you may be asked]].

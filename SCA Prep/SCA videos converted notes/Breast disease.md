@@ -15,7 +15,7 @@ source_videos: [67]
 ## Breast lump: consultation priorities
 **First establish:** age; onset, site and growth; pain; relation to periods; pregnancy/lactation; trauma; previous breast disease or imaging. Ask about skin tethering, dimpling or redness, nipple inversion, spontaneous discharge and axillary lumps. Include constitutional symptoms and previous cancer treatment.
 
-Explore the patient's fear directly: “What was your first thought when you found the lump?” Establish why they came today, any delay through fear or embarrassment, and available support. A painful lump can still need cancer assessment.
+Explore the patient's fear directly: *“What was your first thought when you found the lump?”* Establish why they came today, any delay through fear or embarrassment, and available support. A painful lump can still need cancer assessment.
 
 Offer prompt breast and axillary examination with consent and a chaperone. Describe position, size, consistency, mobility, tenderness, skin/nipple changes and nodes. If infection is suspected, assess observations and systemic illness.
 ### Referral decisions
@@ -29,7 +29,7 @@ Offer prompt breast and axillary examination with consent and a chaperone. Descr
 | Unexplained breast lump, age **<30** | Consider non-urgent breast referral; escalate if the clinical findings are suspicious |
 Use the [NICE NG12 breast criteria](https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-site-of-cancer#breast-cancer). A reassuring previous screening mammogram does not exclude a new symptomatic cancer. Do not delay a needed referral while arranging independent imaging.
 
-**Explain:** “Many breast lumps are benign, but an examination alone cannot reliably tell us what this is. The breast team can examine you and arrange imaging and a sample if needed.” Do not label a mobile lump definitively benign before assessment.
+**Explain:** *“Many breast lumps are benign, but an examination alone cannot reliably tell us what this is. The breast team can examine you and arrange imaging and a sample if needed.”* Do not label a mobile lump definitively benign before assessment.
 ## Suspected or confirmed breast cancer
 Clarify whether the patient has a new symptom, an abnormal screening result or a confirmed diagnosis. Ask what they have already been told and what they most need from this appointment.
 
@@ -64,7 +64,7 @@ Distinguish **risk assessment**, genetic counselling/testing and enhanced survei
 ## Breast screening discussion
 In England, routine invitations are generally every **3 years from age 50 up to the 71st birthday**; the first invitation may arrive between 50 and 53. People aged 71 or over can request screening. Explain benefits and limitations, including false positives, missed cancers and overdiagnosis. New symptoms need diagnostic assessment regardless of screening eligibility. [NHS screening invitations](https://www.nhs.uk/tests-and-treatments/breast-screening-mammogram/who-breast-screening-is-for/).
 ## Example consultation phrases
-- **Relevant family history:** “Sometimes breast problems can run in families. Has anyone in your family had breast problems of any kind?” Follow with the relationship, diagnosis and age.
-- **Explain assessment:** “I'd like to examine the lump and the rest of the breast, including the glands under the arm. That helps us work out what assessment is needed next.”
-- **Abscess drainage:** “The team may use ultrasound to find the collection and guide drainage of the pus.”
+- **Relevant family history:** *“Sometimes breast problems can run in families. Has anyone in your family had breast problems of any kind?”* Follow with the relationship, diagnosis and age.
+- **Explain assessment:** *“I'd like to examine the lump and the rest of the breast, including the glands under the arm. That helps us work out what assessment is needed next.”*
+- **Abscess drainage:** *“The team may use ultrasound to find the collection and guide drainage of the pus.”*
 - For a suspicious lump, use the uncertain-result/cancer discussion wording in [[02 - Consultation settings and challenging scenarios#Bad news and abnormal results]], matched to what is actually known.

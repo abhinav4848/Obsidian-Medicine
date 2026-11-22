@@ -122,7 +122,7 @@ Invite the patient's own explanation and fears, including a fear of sudden death
 The recording groups these five together for teaching; cardiovascular disease is a broader term and is not limited to this list.
 ### Atherosclerosis
 The source's explanation of atherosclerosis is:
-> Mr. X, fatty deposit or plaque builds up inside arteries that leads to narrowing, and that leads to reduced blood flow. The reduced blood flow can lead to reduction in oxygen, and that can lead to the kind of symptoms that you were describing. #explanation 
+> *Mr. X, fatty deposit or plaque builds up inside arteries that leads to narrowing, and that leads to reduced blood flow. The reduced blood flow can lead to reduction in oxygen, and that can lead to the kind of symptoms that you were describing.* #explanation 
 ### Risk Factors
 
 | Non-Modifiable                                           | Modifiable Risk factors                                                                       |
@@ -181,11 +181,11 @@ Within cardiac causes, consider:
 ### Establish the time course immediately
 The recording uses three early prompts:
 
-> Mister x, you mentioned chest pain. Can I just quickly ask, have you got any pain right now?
+> *Mister x, you mentioned chest pain. Can I just quickly ask, have you got any pain right now?*
 
-> Mister x, can I just ask, has any of this pain ever been when you're sitting down at rest?
+> *Mister x, can I just ask, has any of this pain ever been when you're sitting down at rest?*
 
-> And Mr. X, can I ask, have you had any of this chest pain in the last twelve hours?
+> *And Mr. X, can I ask, have you had any of this chest pain in the last twelve hours?*
 
 - These establish urgency; they do not replace assessment of the full presentation.
 - **New or worsening pain at rest may represent ACS**.
@@ -236,7 +236,7 @@ but their absence does not make an acute presentation safe.
 
 The transcript's complete patient explanation is:
 
-> Mr X, the blood supply to the heart is blocked, usually by a blood clot, which can lead to less oxygen reaching the heart muscle. This can cause damage or death to the heart muscle, which can result in pain. We need to unblock this blockage using either medication or a surgical procedure.
+> *Mr X, the blood supply to the heart is blocked, usually by a blood clot, which can lead to less oxygen reaching the heart muscle. This can cause damage or death to the heart muscle, which can result in pain. We need to unblock this blockage using either medication or a surgical procedure.*
 
 - Explain the working concern, the need for urgent transfer, and the likely hospital investigations.
 
@@ -479,7 +479,7 @@ In a stable consultation, establish:
 ### Rate control and rhythm control
 The transcript explains the three management goals as follows:
 
-> Mr. X treatment can be aimed at three things, bringing your heart rate down, bringing your heart rate back to its normal rhythm, and preventing the complications that can happen with atrial fibrillation.
+> *Mr. X treatment can be aimed at three things, bringing your heart rate down, bringing your heart rate back to its normal rhythm, and preventing the complications that can happen with atrial fibrillation.*
 
 - Rate control is often the initial strategy.
 - Rhythm control may be preferable in new-onset AF, reversible causes, AF-related heart failure or other appropriate circumstances.
@@ -617,7 +617,7 @@ Review:
 
 The source introduces its safety questions explicitly:
 
-> Mr X, can I check a few key symptoms that can occur with very high blood pressure?
+> *Mr X, can I check a few key symptoms that can occur with very high blood pressure?*
 
 Ask about:
 - chest pain,
@@ -807,7 +807,7 @@ Establish:
 ### Confirmed DVT and subsequent review
 The transcript's patient explanation is:
 
-> Mrs X, this is a blood clot in one of the deep veins in your leg.
+> *Mrs X, this is a blood clot in one of the deep veins in your leg.*
 
 Explain:
 - why anticoagulation is needed,

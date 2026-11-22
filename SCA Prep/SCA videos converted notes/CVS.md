@@ -28,7 +28,7 @@ source_videos: [11, 12, 13, 14, 15]
 - Explore functional change: walking distance, stairs, sleep, work/driving, caring duties and support at home. Link smoking, alcohol, diet and activity questions to this presentation.
 - Ask what the patient understands, fears and hopes to achieve; address those answers in the plan.
 ## Primary prevention
-**Explain:** “We estimate your chance of a future heart attack or stroke so we can decide together how to reduce it.” Describe atherosclerosis as fatty deposits narrowing arteries.
+**Explain:** *“We estimate your chance of a future heart attack or stroke so we can decide together how to reduce it.”* Describe atherosclerosis as fatty deposits narrowing arteries.
 
 Use QRISK3 in adults aged 25–84 without established CVD, including type 2 diabetes. Type 1 diabetes, familial lipid disorders and CKD with eGFR <60 and/or albuminuria have separate high-risk pathways. A family history of ordinary high cholesterol alone is not familial hypercholesterolaemia.
 
@@ -39,10 +39,10 @@ Use QRISK3 in adults aged 25–84 without established CVD, including type 2 diab
 | Age ≥85 | Consider atorvastatin 20 mg, with frailty, prognosis and treatment burden in mind |
 | Type 1 diabetes | Offer if >40, duration >10 years, nephropathy or other CVD risk factors; consider in younger adults |
 | CKD | Offer atorvastatin 20 mg; titration depends on renal function |
-Explain percentages as natural frequencies over a stated period: “About 20 of 100 similar people over ten years,” without suggesting certainty. Discuss absolute benefit and harms; do not invent an individual treatment benefit. Aspirin is not routine primary prevention. Agree achievable changes and a review rather than delivering a generic lifestyle list. [NICE NG238](https://www.nice.org.uk/guidance/ng238/chapter/Recommendations)
+Explain percentages as natural frequencies over a stated period: *“About 20 of 100 similar people over ten years,”* without suggesting certainty. Discuss absolute benefit and harms; do not invent an individual treatment benefit. Aspirin is not routine primary prevention. Agree achievable changes and a review rather than delivering a generic lifestyle list. [NICE NG238](https://www.nice.org.uk/guidance/ng238/chapter/Recommendations)
 ## Chest pain and suspected ACS
 ### Focused assessment
-Ask early: **“Do you have pain now?” “When exactly was the last episode?” “Has it happened at rest?”** Establish onset, duration, radiation, exertional pattern, progression and accompanying sweating, nausea, breathlessness or collapse.
+Ask early: ***“Do you have pain now?”* *“When exactly was the last episode?”* *“Has it happened at rest?”*** Establish onset, duration, radiation, exertional pattern, progression and accompanying sweating, nausea, breathlessness or collapse.
 
 | Pattern | Consider |
 |---|---|
@@ -71,7 +71,7 @@ For suspected ACS arrange help promptly, give aspirin 300 mg unless contraindica
 ## Stable angina
 Confirm the predictable exertional pattern and exclude new rest pain, crescendo symptoms or ongoing pain. Ask about activity restriction, GTN use, medication adherence and fear of exercise.
 
-**Explain:** “The heart muscle is temporarily getting less oxygen than it needs, usually because its arteries have narrowed.”
+**Explain:** *“The heart muscle is temporarily getting less oxygen than it needs, usually because its arteries have narrowed.”*
 
 - Short-acting GTN for episodes and before predictable exertion. Sit down; warn about headache/dizziness and check PDE5-inhibitor use. Repeat after five minutes if pain persists; if still present five minutes after the second dose, call 999. A changed/severe pattern needs earlier emergency assessment.
 - First maintenance choice is a beta-blocker or CCB. Review symptoms, pulse/BP, contraindications and tolerability before titration, switching or combination therapy. When combining with a beta-blocker use a dihydropyridine such as amlodipine, not verapamil.
@@ -99,7 +99,7 @@ Confirm AF with ECG; intermittent suspected AF may require ambulatory recording.
 ### Suspected diagnosis
 Ask about trajectory, exertional capacity, orthopnoea, PND, oedema, weight change, chest pain, palpitations and precipitants such as NSAIDs. Explore sleep, ADLs, carers and fear of the word “failure.”
 
-**Explain:** “The heart is not pumping or filling as effectively as it should. It does not mean it has stopped.” Explain an echo as ultrasound assessing the heart's structure and function.
+**Explain:** *“The heart is not pumping or filling as effectively as it should. It does not mean it has stopped.”* Explain an echo as ultrasound assessing the heart's structure and function.
 
 Severe acute dyspnoea, hypoxia, pulmonary oedema, ACS features or shock needs emergency hospital care. Do not wait for community BNP testing.
 
@@ -171,35 +171,35 @@ New abdominal/back pain, collapse or shock with possible AAA → emergency trans
 - **Digoxin:** nausea, visual disturbance, confusion or arrhythmia may signal toxicity; review renal function, electrolytes and interactions. Levels are indicated for suspected toxicity/specific questions, not routine screening; sample ≥6 hours after a dose.
 ## Example consultation phrases
 ### Symptoms, background and risk
-- **Chest-pain safety:** “Do you have any pain right now?” / “Have you had this pain at rest?” / “When exactly was the last episode—was it within the last 12 hours?” Ask neutrally and act on the answer.
-- **Link lifestyle to the problem:** “Our diet can affect heart health. Could I ask a bit about your diet?”
-- **Diet detail:** “Can you take me through what you normally eat in a typical day? How much salt or processed food do you have?”
-- **Activity:** “How physically active are you?” Follow up with duration, intensity and symptoms rather than assuming an exercise target suits an acutely unwell person.
-- **Palpitations:** “People can mean different things by palpitations. Could you explain what you mean?” / “Could you tap out the rhythm for me?”
-- **Clot risk:** “Can I check a few risk factors we think about when someone may have a blood clot?”
-- **Support when arranging care:** “You mentioned your husband is at work. Would you like me to ring him or let him know?”
+- **Chest-pain safety:** *“Do you have any pain right now?”* / *“Have you had this pain at rest?”* / *“When exactly was the last episode—was it within the last 12 hours?”* Ask neutrally and act on the answer.
+- **Link lifestyle to the problem:** *“Our diet can affect heart health. Could I ask a bit about your diet?”*
+- **Diet detail:** *“Can you take me through what you normally eat in a typical day? How much salt or processed food do you have?”*
+- **Activity:** *“How physically active are you?”* Follow up with duration, intensity and symptoms rather than assuming an exercise target suits an acutely unwell person.
+- **Palpitations:** *“People can mean different things by palpitations. Could you explain what you mean?”* / *“Could you tap out the rhythm for me?”*
+- **Clot risk:** *“Can I check a few risk factors we think about when someone may have a blood clot?”*
+- **Support when arranging care:** *“You mentioned your husband is at work. Would you like me to ring him or let him know?”*
 ### Plain-language explanations
-- **Atherosclerosis:** “Fatty deposits, sometimes called plaques, can build up in the arteries. They narrow the space for blood to flow through.”
-- **Angina versus MI:** “Angina is when the heart muscle temporarily isn't getting enough oxygen, often because its arteries are narrowed. A heart attack causes damage to the muscle when its blood supply is severely reduced or blocked.”
-- **Why treat angina:** “Angina is a warning sign. Managing it helps control symptoms and reduce the risk of other heart problems.”
-- **GTN:** “The spray relaxes and widens blood vessels and can ease the pain within a few minutes. Sit down when you use it, as it can make you dizzy.” Follow with the actual dose and emergency plan.
-- **AF:** “It's a heart condition that makes the heartbeat irregular. Sometimes it can be fast as well. We need to manage the symptoms and reduce the risk of complications, particularly stroke.”
-- **Rhythm control:** “One option the specialist may consider is trying to get the irregular heartbeat back into a normal rhythm.”
-- **Holter monitor:** “It records your heart rhythm over time, so we can link your symptoms with what your heart is doing then.”
-- **Echo:** “It's an ultrasound scan of the heart. It looks at the heart's structure and how it is working, including how blood flows through it.”
-- **NT-proBNP:** “This is a blood test that helps us work out whether your symptoms could be related to the heart.”
-- **Ambulatory BP monitor:** “A cuff on your arm measures your blood pressure automatically at intervals during the day. It helps us see what the pressure is like outside the clinic.”
-- **DVT:** “This is a blood clot in one of the deep veins of your leg.”
-- **Tamponade:** “Fluid has built up around the heart and is putting pressure on it, so it cannot fill and pump as well. That's why urgent treatment to relieve the pressure is needed.”
-- **Varicose veins:** “These are enlarged, twisted veins in the leg.”
+- **Atherosclerosis:** *“Fatty deposits, sometimes called plaques, can build up in the arteries. They narrow the space for blood to flow through.”*
+- **Angina versus MI:** *“Angina is when the heart muscle temporarily isn't getting enough oxygen, often because its arteries are narrowed. A heart attack causes damage to the muscle when its blood supply is severely reduced or blocked.”*
+- **Why treat angina:** *“Angina is a warning sign. Managing it helps control symptoms and reduce the risk of other heart problems.”*
+- **GTN:** *“The spray relaxes and widens blood vessels and can ease the pain within a few minutes. Sit down when you use it, as it can make you dizzy.”* Follow with the actual dose and emergency plan.
+- **AF:** *“It's a heart condition that makes the heartbeat irregular. Sometimes it can be fast as well. We need to manage the symptoms and reduce the risk of complications, particularly stroke.”*
+- **Rhythm control:** *“One option the specialist may consider is trying to get the irregular heartbeat back into a normal rhythm.”*
+- **Holter monitor:** *“It records your heart rhythm over time, so we can link your symptoms with what your heart is doing then.”*
+- **Echo:** *“It's an ultrasound scan of the heart. It looks at the heart's structure and how it is working, including how blood flows through it.”*
+- **NT-proBNP:** *“This is a blood test that helps us work out whether your symptoms could be related to the heart.”*
+- **Ambulatory BP monitor:** *“A cuff on your arm measures your blood pressure automatically at intervals during the day. It helps us see what the pressure is like outside the clinic.”*
+- **DVT:** *“This is a blood clot in one of the deep veins of your leg.”*
+- **Tamponade:** *“Fluid has built up around the heart and is putting pressure on it, so it cannot fill and pump as well. That's why urgent treatment to relieve the pressure is needed.”*
+- **Varicose veins:** *“These are enlarged, twisted veins in the leg.”*
 ### Common questions
-- **“Will these tablets be for life?”** “They're usually long-term treatment to control symptoms and reduce risk. We'll monitor how you're doing and review or adjust them if things change.” Do not imply secondary prevention can routinely be stopped.
-- **“Can I exercise with angina?”** “Regular gentle activity can help when the condition is stable. Build up appropriately, stop if you get chest pain and follow your action plan.”
-- **“Will my heart stop?”** “Most palpitations aren't life-threatening, but we need to check for serious causes. If we find a high-risk problem, we'll arrange prompt treatment.” Reassure only after assessing the presentation.
-- **“Can stress or caffeine cause this?”** “They can trigger palpitations in some people. Reducing caffeine and addressing stress may help, alongside checking the cause.”
-- **“Will I need a procedure?”** “That depends on what is causing the palpitations. Lifestyle changes or medicine help many people; some problems can be treated with a procedure.”
-- **“Is high BP just stress?”** “Stress can affect blood pressure, but there are other reasons it can remain high. We need to assess the overall pattern.”
-- **“Is my home machine accurate?”** “What kind of monitor do you have? Where did you get it, and has it been checked?” Confirm cuff size and technique as well.
+- ***“Will these tablets be for life?”*** *“They're usually long-term treatment to control symptoms and reduce risk. We'll monitor how you're doing and review or adjust them if things change.”* Do not imply secondary prevention can routinely be stopped.
+- ***“Can I exercise with angina?”*** *“Regular gentle activity can help when the condition is stable. Build up appropriately, stop if you get chest pain and follow your action plan.”*
+- ***“Will my heart stop?”*** *“Most palpitations aren't life-threatening, but we need to check for serious causes. If we find a high-risk problem, we'll arrange prompt treatment.”* Reassure only after assessing the presentation.
+- ***“Can stress or caffeine cause this?”*** *“They can trigger palpitations in some people. Reducing caffeine and addressing stress may help, alongside checking the cause.”*
+- ***“Will I need a procedure?”*** *“That depends on what is causing the palpitations. Lifestyle changes or medicine help many people; some problems can be treated with a procedure.”*
+- ***“Is high BP just stress?”*** *“Stress can affect blood pressure, but there are other reasons it can remain high. We need to assess the overall pattern.”*
+- ***“Is my home machine accurate?”*** *“What kind of monitor do you have? Where did you get it, and has it been checked?”* Confirm cuff size and technique as well.
 ## Images to review
 > [!todo] Possible missing image — review
 > **Video:** 12. CVS Cases 2.mp4  

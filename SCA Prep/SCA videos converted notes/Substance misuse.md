@@ -12,7 +12,7 @@ source_videos: [70]
 - [[Substance misuse#Motivational consultation and close|Motivational consultation and close]]
 - [[Substance misuse#Example consultation phrases|Example consultation phrases]]
 ## Shared assessment: alcohol or drug use
-Use a neutral opening: “Can you talk me through what you use in a typical day?” Establish substance, strength, quantity, route, frequency, last use, duration, recent changes and use with alcohol/sedatives or other drugs. Include prescribed opioids and medicines obtained elsewhere.
+Use a neutral opening: *“Can you talk me through what you use in a typical day?”* Establish substance, strength, quantity, route, frequency, last use, duration, recent changes and use with alcohol/sedatives or other drugs. Include prescribed opioids and medicines obtained elsewhere.
 
 Ask about craving, tolerance, loss of control, withdrawal, unsuccessful attempts to stop and harms. Find out **why help is being sought today**, what the substance does for the person and what change they want. Explore previous treatment and what helped or failed.
 
@@ -40,7 +40,7 @@ Specialist withdrawal treatment commonly uses a reducing benzodiazepine regimen 
 
 For harmful use without dependence, offer personalised feedback, a brief motivational intervention, an achievable reduction plan and follow-up. Explore triggers and alternatives. Where dependence is established, link withdrawal planning to psychological treatment and relapse prevention, including specialist consideration of acamprosate or naltrexone when appropriate. Treatment also needs practical support with housing, relationships and comorbid mental illness.
 
-**Useful language:** “The shaking when you miss a drink suggests your body may have become dependent. Stopping suddenly could be dangerous. Let's arrange a supported plan so you can make this change safely.”
+**Useful language:** *“The shaking when you miss a drink suggests your body may have become dependent. Stopping suddenly could be dangerous. Let's arrange a supported plan so you can make this change safely.”*
 ## Opioid use, dependence and withdrawal
 Include heroin and prescribed codeine, tramadol, morphine or oxycodone. Establish route, source, usual dose, last dose, recent abstinence, concurrent sedatives and whether they are already receiving methadone/buprenorphine. Check the treatment service, dispensing pharmacy, supervision arrangements and missed doses rather than duplicating a prescription.
 
@@ -56,16 +56,16 @@ Ask about frequency, potency, route, tobacco use, reason for use, dependence/wit
 
 Assess cough/breathlessness where relevant, driving and safeguarding. Offer a clear discussion of risks and a collaborative reduction/cessation plan, psychological support and drug-service referral when needed. Acute psychosis or immediate danger needs urgent mental health assessment. Persistent vomiting may require assessment for dehydration and other causes, including cannabis hyperemesis.
 ## Motivational consultation and close
-Ask permission to discuss risks, reflect ambivalence and connect change to the patient's own goals. “What would be better in your life if this changed?” Agree one realistic next step and identify barriers. Avoid moralising or demanding a promise to stop.
+Ask permission to discuss risks, reflect ambivalence and connect change to the patient's own goals. *“What would be better in your life if this changed?”* Agree one realistic next step and identify barriers. Avoid moralising or demanding a promise to stop.
 
 Specify the referral, contact arrangements and review date. Give explicit return instructions for withdrawal, confusion, seizures, breathing problems or deteriorating mental health. Ensure the plan includes children/dependants and a safe way to contact the patient.
 ## Example consultation phrases
-- **View of use:** “What are your thoughts about the amount of alcohol you drink?”
-- **Function/trigger:** “What do you think is the reason for drinking?” / “What has made you seek help at this point?”
-- **Withdrawal history:** “What happens when you don't drink for a couple of days?” Ask about actual experience; do not suggest an unsupported trial of stopping if dependence is possible.
-- **Previous attempts:** “Have you tried to cut down before? What did you try, and how did it go?”
-- **Other substances:** “People sometimes use alcohol alongside other drugs or painkillers. Could I ask whether you use anything else?”
-- **CAGE — cut down:** “Have you ever felt you should cut down your drinking?”
-- **CAGE — annoyed:** “Have people annoyed you by criticising your drinking?”
-- **CAGE — guilty:** “Have you ever felt bad or guilty about your drinking?”
-- **CAGE — eye-opener:** “Have you ever needed a drink first thing in the morning to steady yourself or get going?”
+- **View of use:** *“What are your thoughts about the amount of alcohol you drink?”*
+- **Function/trigger:** *“What do you think is the reason for drinking?”* / *“What has made you seek help at this point?”*
+- **Withdrawal history:** *“What happens when you don't drink for a couple of days?”* Ask about actual experience; do not suggest an unsupported trial of stopping if dependence is possible.
+- **Previous attempts:** *“Have you tried to cut down before? What did you try, and how did it go?”*
+- **Other substances:** *“People sometimes use alcohol alongside other drugs or painkillers. Could I ask whether you use anything else?”*
+- **CAGE — cut down:** *“Have you ever felt you should cut down your drinking?”*
+- **CAGE — annoyed:** *“Have people annoyed you by criticising your drinking?”*
+- **CAGE — guilty:** *“Have you ever felt bad or guilty about your drinking?”*
+- **CAGE — eye-opener:** *“Have you ever needed a drink first thing in the morning to steady yourself or get going?”*
