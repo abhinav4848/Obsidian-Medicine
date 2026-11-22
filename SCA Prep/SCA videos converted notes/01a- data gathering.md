@@ -7,8 +7,7 @@ urls:
 - Psychosocial: Patient's life issues
 - ICE: Patient concerns
 
-Must do bits: Red flag bubble, Social History (PSY Bubble), ICE bubble
-
+**Must do bits**: Red flag bubble, Social History (PSY Bubble), ICE bubble
 # Introduction
 Early open questions: 
 - Weak: Tell me more about... 

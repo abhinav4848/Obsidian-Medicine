@@ -113,39 +113,38 @@ Establish support, caring responsibilities and the effect of symptoms on daily a
 
 Invite the patient's own explanation and fears, including a fear of sudden death, or an expectation of a particular scan.
 ## Primary prevention of cardiovascular disease
-**Primary prevention:** reduces the likelihood of a first cardiovascular event.
-
+**Primary prevention:** reduces the likelihood of a first cardiovascular event. 
 **Secondary prevention** applies after established atherosclerotic disease. There are 5 of them
 1. MI, Angina,
 2. Stroke, TIA, 
 3. Peripheral arterial disease.
 
 The recording groups these five together for teaching; cardiovascular disease is a broader term and is not limited to this list.
-
+### Atherosclerosis
 The source's explanation of atherosclerosis is:
+> Mr. X, fatty deposit or plaque builds up inside arteries that leads to narrowing, and that leads to reduced blood flow. The reduced blood flow can lead to reduction in oxygen, and that can lead to the kind of symptoms that you were describing. #explanation 
+### Risk Factors
 
-> Mister X, fatty deposit or plaque builds up inside arteries that leads to narrowing, and that leads to reduced blood flow. The reduced blood flow can lead to reduction in oxygen, and that can lead to the kind of symptoms that you were describing.
+| Non-Modifiable                                           | Modifiable Risk factors                                                                       |
+| -------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| - age <br>- family history of premature CVD, or personal | - Smoking, Alcohol<br>- Diet, Obesity (Cholesterol)<br>- BP<br>- HbA1c<br>- Physical activity |
 
-Separate factors that **cannot be changed**, such as:
-- age and
-- family history,
-
-from those that **can be addressed**, such as:
-- smoking,
-- blood pressure,
-- cholesterol,
-- inactivity and
-- diet.
-- Explain risk as an absolute probability over time.
-- A 20% ten-year risk means approximately 20 people out of 100 with similar risk factors may develop a cardiovascular event over ten years; it does not mean that an event is certain or imminent.
+### Risk
+Explain risk as an absolute probability over time.
+- A 20% ten-year risk means approximately 20 people out of 100 with similar risk factors may develop a cardiovascular event over ten years; it does not mean that an event is certain or imminent. #explanation
 
 - QRISK3 supports assessment in appropriate people without established CVD.
 - It should not be used to decide whether someone with established disease needs secondary prevention.
-- Type 1 diabetes, significant CKD and familial lipid disorders require their own approaches rather than reassurance from a low calculated score.
+- QRISK doesn't work in these. They require their own approaches rather than reassurance from a low calculated score.
+	- T1DM, 
+	- significant CKD
+	- familial lipid disorders 
 ### Lipid lowering and shared decisions
-- For usual primary prevention, offer atorvastatin 20 mg when the ten-year QRISK3 estimate is at least 10%; a lower score does not exclude treatment after an informed discussion.
-- Consider treatment at age 85 or over.
-- In type 1 diabetes, the recording omits **other CVD risk factors** from the reasons to offer a statin; consider the full criteria, including age, duration and nephropathy.
+- Primary prevention
+	- 10y QRISK3 estimate >= 10% / T1DM / [[chronic kidney disease|CKD]] / Lp(a) 90 nmol/L
+	- Atorvastatin 20 mg
+	- A lower score does not exclude treatment after an informed discussion.
+- Consider treatment at age 85 or over as this age itself is a risk factor.
 - CKD and familial hypercholesterolaemia also need the relevant disease pathway.
 - Do not routinely prescribe aspirin for primary prevention. [NICE NG238](https://www.nice.org.uk/guidance/ng238/chapter/Recommendations).
 
@@ -160,7 +159,7 @@ Explore:
 ## Chest pain and suspected acute coronary syndrome
 - Chest pain requires an open differential.
 - **Cardiac pain:** may feel like pressure, heaviness or tightness, sometimes radiating to the arm, jaw or neck.
-- Exertion and relief with rest support angina, but atypical symptoms do not exclude serious disease.
+- Exertion pain + relief with rest: Angina, but atypical symptoms do not exclude serious disease.
 
 **Respiratory causes** may produce:
 - pleuritic pain,

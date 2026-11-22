@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "SCA Prep/Audiobook Notes/SCA Cases/03 - Cardiovascular presentations.md",
+                "file": "SCA Prep/SCA videos converted notes/02 - Consultation settings and challenging scenarios.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "03 - Cardiovascular presentations"
+              "title": "02 - Consultation settings and challenging scenarios"
             }
           }
         ]
@@ -104,7 +104,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "SCA Prep/Audiobook Notes/SCA Cases/03 - Cardiovascular presentations.md",
+                "file": "SCA Prep/SCA videos converted notes/02 - Consultation settings and challenging scenarios.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -244,7 +244,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "SCA Prep/Audiobook Notes/SCA Cases/03 - Cardiovascular presentations.md",
+                "file": "SCA Prep/SCA videos converted notes/02 - Consultation settings and challenging scenarios.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -276,15 +276,17 @@
   },
   "active": "3bab0649a385eef0",
   "lastOpenFiles": [
+    "SCA Prep/SCA videos converted notes/01a- data gathering.md",
+    "SCA Prep/SCA videos converted notes/02 - Consultation settings and challenging scenarios.md",
+    "SCA Prep/Audiobook Notes/SCA Cases/03 - Cardiovascular presentations.md",
+    "chronic kidney disease.md",
+    "ckd classification & monitoring.md",
+    "SCA Prep/SCA videos converted notes/01b- groundwork- management.md",
     "Codex/backups/2026-11-21/00 - SCA audiobook notes index.before-removing-source-boxes.txt",
     "Codex/backups/2026-11-21/03 - Cardiovascular presentations.before-removing-source-boxes.txt",
-    "SCA Prep/SCA videos converted notes/01b- groundwork- management.md",
     "Codex/backups/2026-11-21/03 - Cardiovascular presentations.before-reference-style.txt",
     "Codex/backups/2026-11-21",
     "SCA Prep/SCA videos converted notes/01c- groundwork- relating to others.md",
-    "SCA Prep/SCA videos converted notes/02 - Consultation settings and challenging scenarios.md",
-    "SCA Prep/SCA videos converted notes/01a- data gathering.md",
-    "SCA Prep/Audiobook Notes/SCA Cases/03 - Cardiovascular presentations.md",
     "SCA Prep/Audiobook Notes/SCA Cases/02 - SCA consultation case types.md",
     "SCA Prep/Audiobook Notes/SCA Cases/00 - SCA audiobook notes index.md",
     "AI generated/depression and mental health assessment - questions to ask.md",
@@ -311,8 +313,6 @@
     "Codex/attachments/FourteenFish portfolio/2026-10-10 Bridging physical and mental health teaching.pdf",
     "Codex/attachments/FourteenFish portfolio",
     "Codex/FourteenFish portfolio/Guidance/Writing style and revision learning.md",
-    "Codex/backups/2026-11-15 FourteenFish post-ARCP before user wording revision.txt",
-    "Codex/FourteenFish portfolio/Sources/2026-10-01 TPD discussion source.md",
     "attachments/calcinosis cutis- of thumb.png",
     "flow charts/cervical cancer screening pathway.canvas",
     "flow charts/hypertension management.canvas",
