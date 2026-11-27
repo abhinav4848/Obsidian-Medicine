@@ -82,11 +82,11 @@ Brest lumps: *There's a lot of breast conditions that can run in families, can I
 Ask based on relevance. Ask in a two way approach: How is life impacting medicine and medicine impacting life. 
 ### Home: 
 - *Who else lives at home*- **Support systems**
-	- *Are they wife / kids?*
+	- *Are there wife / kids?*
 		- *What does your wife think about this? Have you spoken to her about this?* 
 			- You can later on bring it back like *You mentioned your wife thinks this*, *You mentioned your wife already helps you with this*
-	- *Are you a carer for somebody.* 
-	- *If I am to break some bad news to you right now, who have you got to discuss with when you're stressed/worried.* 
+	- *Are you a carer for somebody?*
+	- *If I am to break some bad news to you right now, who have you got to discuss with when you're stressed/worried/thinking about this later on?* 
 - **ADLs**- Shopping/Cooking/Cleaning
 	- *How are you getting on with these.* 
 	- *Do you have any carers/family*
@@ -103,7 +103,6 @@ Ask based on relevance. Ask in a two way approach: How is life impacting medicin
 - *You mentioned some indigestion. Things like Alcohol can do it. Can I check if you drink any alcohol?* 
 ### Reversed approach
 **Other problems causing use of smoking/alcohol.**
-
 *You mentioned things have been difficult recently. Sometimes when people go through difficult times, they may turn to things they think may help them cope.* 
 - *Things like smoking, things like alcohol. Can I check if you do any of those?* 
 
@@ -111,7 +110,7 @@ Ask based on relevance. Ask in a two way approach: How is life impacting medicin
 - *Things like smoking, things like alcohol even. Can I check if you do any of those?* 
 
 **WASH**: #mnemonic *Do these 4 as a must. Rest optional:* Work/Alcohol/Smoking/Home 
-- +- (Washed: Exercise/Diet) 
+- +- (expand mnemonic to "Washed": Exercise/Diet) 
 - +- Caffeine/Sleep/Stress 
 - +- Travel 
 - +- Recreational drugs
