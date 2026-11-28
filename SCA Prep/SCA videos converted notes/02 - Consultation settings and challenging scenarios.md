@@ -61,15 +61,15 @@ See [[01c- groundwork- relating to others#Reasoning, relevance and reflection]]
 
 Remote observations and patient measurements may help; they do not replace an examination that is needed.
 ## Assessment and management
-Give the working diagnosis/differentials, offer an explanation and put the issues on the table. Decide whether you need to take the lead. A plan to arrange examination still needs reasoning, logistics, interim care and appropriate follow-up.
-- Is there something requiring action **now**, **today** or on an **urgent** basis?
-- Does the patient need to be seen? When, where and by whom? 
-- Why is examination needed, and what will you assess?
-- What investigations or treatment might follow that assessment?
-- What is likely to happen at the practice, clinic or hospital?
-- What follow-up is needed?
-- What deterioration before assessment would require earlier help?
-Put necessary follow-up and safety-netting on the issue list early, then deliver them.
+Same principles as telephone cases.
+- **Manage the situation:** give the working diagnosis/differentials, offer an explanation and put the **issues on the table**. Decide whether you need to take the lead; include practical circumstances, logistics and interim care.
+- **Do they need to be seen? Safety first:** is action needed **now**, **today** or on an **urgent** basis? When, where and by whom should they be seen? What should they do while waiting, and what deterioration would require earlier help?
+- **Explain what will happen when they are seen:** describe the likely assessment and what treatment might follow at the practice, clinic or hospital.
+- **Vocalise examinations:** explain why examination is needed and what you will assess.
+- **Vocalise investigations:** explain which investigations might be needed and why—for example, an **ECG or blood tests**, where appropriate.
+- **Clarify follow-up and safety-netting:** when and with whom will they be reviewed? What should prompt further help, how urgently and from where? Put these on the issue list **early**, then deliver them.
+
+***Have you taken the story forward?*** The patient should understand **what happens next, who arranges it and what to do in the meantime**.
 ### Explain what will happen when they are seen
 - **Seeing you:** *"When you come and see me, this is what's going to happen."*
 - **Seeing the clinic doctor:** *"When you see the doctor in the clinic, this is what's likely to happen."*
