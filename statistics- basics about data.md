@@ -11,10 +11,10 @@ aliases:
 *see [[statistics- significance tests]]* 
 # Paired vs Unpaired
 
-| Type              | Definition                                                                           | Example                           |
-| ----------------- | ------------------------------------------------------------------------------------ | --------------------------------- |
+| Type              | Definition                                                                   | Example                       |
+| ----------------- | ---------------------------------------------------------------------------- | ----------------------------- |
 | **Paired data**   | Data obtained from the same individuals measured twice or from matched pairs | Weight before vs after a diet |
-| **Unpaired data** | Data obtained from two independent groups of individuals                         | Drug group vs placebo group   |
+| **Unpaired data** | Data obtained from two independent groups of individuals                     | Drug group vs placebo group   |
 ### Parametric Tests
 Normally distributed numerical data. 
 There is meaningful distances between numbers

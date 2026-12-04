@@ -76,7 +76,7 @@ Migraine during pregnancy
 - avoid aspirin and opioids such as codeine during pregnancy
  
 Migraine and the combined oral contraceptive (COC) pill  
-- if patients have **migraine with aura** then the COC is absolutely contraindicated due to an increased risk of stroke (relative risk 8.72)
+- if patients have **migraine with aura** then the COC is absolutely contraindicated due to an increased risk of stroke (relative risk 8.72) 🚩
 
 Migraine and menstruation 
 - many women find that the frequency and severity of migraines increase around the time of menstruation
