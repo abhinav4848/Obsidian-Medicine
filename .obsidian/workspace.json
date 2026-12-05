@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "asthma- management 2024.md",
+                "file": "housekeeping/gp portfolio.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "asthma- management 2024"
+              "title": "gp portfolio"
             }
           },
           {
@@ -36,8 +36,7 @@
               "title": "Recommendations | Asthma: diagnosis, monitoring and chronic asthma management (BTS, NICE, SIGN) | Guidance | NICE"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -119,6 +118,7 @@
             "state": {
               "type": "localgraph",
               "state": {
+                "file": "housekeeping/gp portfolio.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -258,6 +258,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "housekeeping/gp portfolio.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -287,8 +288,14 @@
       "graph:Open graph view": false
     }
   },
-  "active": "7d07c78b535f54c6",
+  "active": "3bab0649a385eef0",
   "lastOpenFiles": [
+    "housekeeping/important contact numbers for leicester.md",
+    "housekeeping/memorise.base",
+    "housekeeping/revise recent changes.base",
+    "housekeeping/rules for this vault.md",
+    "asthma- inhalers.md",
+    "asthma- drugs.md",
     "asthma- management 2024.md",
     "migraine.md",
     "plasma viscosity.md",
@@ -309,8 +316,6 @@
     "Codex/backups/2026-11-22/before-dialogue-italics/SCA videos converted notes/Substance misuse.txt",
     "Codex/backups/2026-11-22/before-dialogue-italics/SCA videos converted notes/Sexual health.txt",
     "Codex/backups/2026-11-22/before-dialogue-italics/SCA videos converted notes/Rheumatology.txt",
-    "Codex/backups/2026-11-22/before-dialogue-italics/SCA videos converted notes/Palliative care.txt",
-    "Codex/backups/2026-11-22/before-dialogue-italics/SCA videos converted notes/Respiratory.txt",
     "SCA Prep/Audiobook Notes/SCA Cases/03 - Cardiovascular presentations.md",
     "chronic kidney disease.md",
     "ckd classification & monitoring.md",
@@ -321,11 +326,7 @@
     "housekeeping/study resources.md",
     "Codex/FourteenFish portfolio/AGENTS.md",
     "housekeeping/gp portfolio.md",
-    "Codex/FourteenFish portfolio/Guidance/Current coverage.md",
     "Codex/attachments/FourteenFish portfolio/2026-11-15 Portfolio coverage snapshot.png",
-    "gp patients are getting more complex.md",
-    "SCA Prep/SCA mock exam framework.md",
-    "SCA Prep/sca- consultation keys.md",
     "attachments/calcinosis cutis- of thumb.png",
     "flow charts/cervical cancer screening pathway.canvas",
     "flow charts/hypertension management.canvas",
