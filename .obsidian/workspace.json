@@ -13,16 +13,31 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "migraine.md",
+                "file": "asthma- management 2024.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "migraine"
+              "title": "asthma- management 2024"
+            }
+          },
+          {
+            "id": "7d07c78b535f54c6",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://www.nice.org.uk/guidance/ng245/chapter/Recommendations#pharmacological-management-in-people-aged-12-and-over:~:text=asthma%20management.-,Medicine%20combination%20and%20sequencing%20in%20people%20aged%2012%20and%20over,-For%20guidance%20on",
+                "title": "Recommendations | Asthma: diagnosis, monitoring and chronic asthma management (BTS, NICE, SIGN) | Guidance | NICE",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "Recommendations | Asthma: diagnosis, monitoring and chronic asthma management (BTS, NICE, SIGN) | Guidance | NICE"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -104,7 +119,6 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "migraine.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -244,7 +258,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "migraine.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -274,8 +287,10 @@
       "graph:Open graph view": false
     }
   },
-  "active": "3bab0649a385eef0",
+  "active": "7d07c78b535f54c6",
   "lastOpenFiles": [
+    "asthma- management 2024.md",
+    "migraine.md",
     "plasma viscosity.md",
     "polymyalgia rheumatica.md",
     "statistics- basics about data.md",
@@ -311,8 +326,6 @@
     "gp patients are getting more complex.md",
     "SCA Prep/SCA mock exam framework.md",
     "SCA Prep/sca- consultation keys.md",
-    "clinic learning/2026-08-10 cases seen.md",
-    "clinic learning/2026-06-25 sca questions.md",
     "attachments/calcinosis cutis- of thumb.png",
     "flow charts/cervical cancer screening pathway.canvas",
     "flow charts/hypertension management.canvas",

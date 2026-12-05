@@ -8,6 +8,7 @@ aliases:
   - stepping down treatment
 urls:
   - "[NICE NG245- Asthma](https://www.nice.org.uk/guidance/ng245)"
+  - "[LMSG Asthma > 18yo](https://leicestershire-rutland.communitypharmacy.org.uk/wp-content/uploads/sites/103/2024/07/LLR-Asthma-Guidelines-Final-May-2024.pdf)"
 cssclasses:
   - invert-image
   - red-border
