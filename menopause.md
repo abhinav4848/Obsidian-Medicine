@@ -32,7 +32,6 @@ The rule for duration of use is different for contraception & HRT.
 	- Vasomotor symptoms e.g. hot flushes, night sweats. (called 'Typical Symptoms'). 
 	- Menstrual irregularities. 
 	- Sleep disturbance (due to night sweats or low mood)
-	- Urinary problems.
 	- Joint and muscle pains.
 	- Mood changes (anxiety, loss of confidence, mood swings, irritability)
 	- Cognitive disturbance.
