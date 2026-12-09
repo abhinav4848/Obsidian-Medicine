@@ -11,6 +11,8 @@ aliases:
 COCP ==increases== risk for [[cancer- breast (treatment)|Breast Cancer]] & [[cancer- cervical|Cervical Cancer]], Fibroid, Cervical ectropion.
 - E promotes cervical epithelial proliferation -> Facilitates persistent HPV infection
 - E&P causes breast cell proliferation. 
+- E w/o P (i.e. as HRT in hysterectomy): risk of BC reduced. ([BMS](https://thebms.org.uk/wp-content/uploads/2025/12/01-NEW-INFOGRAPHICS-NOV2025-C.pdf))
+- P w/o E: risk of BC increased ([Fitzpatrick et. al](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1004188))
 
 COCP ==decreases== risk for [[cancer- endometrial|Endometrial Cancer]] & [[cancer- ovarian|Ovarian cancer]], [[cancer- colorectal|Colorectal cancer]].
 - P counteracts E & causes endometrial thinning. 

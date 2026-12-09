@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "hrt.md",
+                "file": "cancer- drugs involved in gynae cancers.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "hrt"
+              "title": "cancer- drugs involved in gynae cancers"
             }
           },
           {
@@ -118,7 +118,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "hrt.md",
+                "file": "cancer- drugs involved in gynae cancers.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -258,7 +258,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "hrt.md",
+                "file": "cancer- drugs involved in gynae cancers.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -290,9 +290,11 @@
   },
   "active": "3bab0649a385eef0",
   "lastOpenFiles": [
+    "hrt.md",
+    "cancer- drugs involved in gynae cancers.md",
+    "cocp.md",
     "menopause.md",
     "contraceptives.md",
-    "hrt.md",
     "housekeeping/gp portfolio.md",
     "housekeeping/important contact numbers for leicester.md",
     "housekeeping/memorise.base",
@@ -324,8 +326,6 @@
     "chronic kidney disease.md",
     "ckd classification & monitoring.md",
     "SCA Prep/Audiobook Notes/SCA Cases/02 - SCA consultation case types.md",
-    "AI generated/depression and mental health assessment - questions to ask.md",
-    "SCA Prep/SCA videos converted notes/CVS.md",
     "Codex/attachments/FourteenFish portfolio/2026-11-15 Portfolio coverage snapshot.png",
     "attachments/calcinosis cutis- of thumb.png",
     "flow charts/cervical cancer screening pathway.canvas",
