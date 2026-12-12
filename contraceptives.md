@@ -32,7 +32,7 @@ Less effective over 90 kgs.
 - Implant- 0.05% will conceive in first year. Most effective contraception after abstinence. (Prevent ovulation + thicken mucus)
 - Depots- Perfect use (0.2% conceive in first year), typical use (6% conceive in first year). MoA: Both. 
 - IUS- Prevents endometrial proliferation, thickens mucus. 
-## Pill (aka POP)
+## Pill (aka POP) %%linked%%
 **MoA**: All PoP (except desogestrel, brand Cerazette) thicken cervical mucus only. Desogestrel is the only PoP which also inhibits ovulation. 
 - No pill free interval. 
 - Can be used for endometriosis. 
@@ -46,6 +46,8 @@ S/E
 - Increased incidence of functional ovarian cysts
 - [[mastalgia|breast tenderness]], weight gain, acne, headaches. These subside in few months. 
 - Breast cancer is UKMEC4 for POP. Best go for IUCD. 
+- [[meningioma]]- small risk. ([Gov.uk link](https://www.gov.uk/drug-safety-update/progestogen-containing-medicines-be-aware-of-a-small-increased-risk-of-meningioma-with-certain-products))
+	- do not use cyproterone acetate, nomegestrol acetate or injectable medroxyprogesterone acetate in patients with current or previous meningioma, and stop treatment if meningioma is diagnosed
 ## Implant (Nexplanon)
 *(Implanon has been replaced by Nexplanon)*
 - Nexplanon (etonogestrel 68 mg) is currently the only progestogen-only implant licensed for use in the UK. 

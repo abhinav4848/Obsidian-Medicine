@@ -52,6 +52,7 @@ POP has no pill-free period.
 - BP to be documented
 - height, weight, BMI
 - weight loss surgery: Patients who have had a gastric sleeve/bypass/duodenal switch cannot have oral contraception ever again due to lack of efficacy, including emergency contraception.
+- See [[contraceptives#Pill (aka POP) linked|POP]]
 # Side Effects
 Vaginal spotting common in first 3 months. 
 	Add tranexamic acid if excess bleed. 

@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "clinic learning/common lines when filing bloods.md",
+                "file": "contraceptives.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "common lines when filing bloods"
+              "title": "contraceptives"
             }
           }
         ]
@@ -57,7 +57,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "gp capabili",
+                "query": "cocp",
                 "matchingCase": false,
                 "explainSearch": true,
                 "collapseAll": true,
@@ -91,7 +91,8 @@
               "title": "Web history"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "cc0aaf324fadf4fd",
@@ -104,7 +105,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "clinic learning/common lines when filing bloods.md",
+                "file": "contraceptives.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -244,7 +245,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "clinic learning/common lines when filing bloods.md",
+                "file": "contraceptives.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -276,12 +277,13 @@
   },
   "active": "3bab0649a385eef0",
   "lastOpenFiles": [
-    "clinic learning/common lines when filing bloods.md",
+    "meningioma.md",
+    "contraceptives.md",
     "cocp.md",
+    "clinic learning/common lines when filing bloods.md",
     "hrt.md",
     "cancer- drugs involved in gynae cancers.md",
     "menopause.md",
-    "contraceptives.md",
     "housekeeping/gp portfolio.md",
     "housekeeping/important contact numbers for leicester.md",
     "housekeeping/memorise.base",
@@ -311,7 +313,6 @@
     "Codex/backups/2026-11-22/before-dialogue-italics/SCA videos converted notes/Rheumatology.txt",
     "SCA Prep/Audiobook Notes/SCA Cases/03 - Cardiovascular presentations.md",
     "chronic kidney disease.md",
-    "ckd classification & monitoring.md",
     "Codex/attachments/FourteenFish portfolio/2026-11-15 Portfolio coverage snapshot.png",
     "attachments/calcinosis cutis- of thumb.png",
     "flow charts/cervical cancer screening pathway.canvas",
