@@ -145,41 +145,49 @@ Agree actions, responsibility and a response time. Be open about the complaints 
 - Acknowledge the difficulty and use neutral language.
 - Normalise common problems without dismissing their experience.
 - Explore what would help them speak; do not assume that silence means a confidentiality concern.
+
 - **Give time:** *"Take your time, there's no rush at all, I'm here whenever you're ready."*
 - **Thank them for making contact:** *"Mr. X, look, I know this is really difficult. I just wanna say thank you for calling us today. It's not easy to talk to a stranger about these things. I just wanna thank you for doing that because I wanna see how we can help."*
+- **Passive reassurance**: Eye contact, Nod, Prolonged silences, active listening. Should appear like doctor is happy to take things slowly, doctor is not pushing you. 
 - **Acknowledge the difficulty of talking:** *"I can see this is clearly a challenging topic to talk about. I do appreciate the difficulty you must have had in discussing this or talking to me about this."*
 - **Swapping chairs:** *"If this was me talking to a stranger about something that was embarrassing, look, I'd find it really hard to do it as well. So I do see it from your point of view. Take your time. I am here to try and help."*
-- **Normalise the problem:** *"What you're talking to me about is actually really common. We tend to see this thing much more than you might imagine on a day to day basis."*
+- **Normalise the problem/Reassure:** *"What you're talking to me about is actually really common. We tend to see this thing much more than you might imagine on a day to day basis."* or *"You'll be surprised how often we actually see this exact query/worry/problem."*
 ## Offer relevant alternatives
+example: male talking about female issues. 
 - **Offer a preferred clinician:** *"I can see this is quite difficult. Would you prefer if I booked you with a female doctor?"*
 - **Offer face-to-face discussion:** *"This is really difficult sometimes to talk over a phone. Would you prefer to come in and talk face to face?"*
-Offer choices that fit the person's difficulty and preferences; consider a chaperone when appropriate.
+Offer choices that fit the person's difficulty and preferences; consider a chaperone when appropriate. 
 ## Confidentiality
+Don't need to offer confidentiality right at the start simply because the patient is quiet. It may just be that the environment of safety hasn't been built yet and they need time. Don't just jump to this line simply because of the prolonged silence at the start. 
 - **Explain confidentiality:** *"Mr. X, of course, the things that we talk about today will remain confidential unless of course there is risk involved."*
 Explain confidentiality and its relevant limits without promising absolute secrecy. An early stock confidentiality line may miss the actual reason for hesitancy; first give them time and explore the difficulty. [GMC confidentiality](https://www.gmc-uk.org/professional-standards/confidentiality).
-# Disengaged patient
-Look for disengagement early: limited attention, repeatedly asking you to repeat yourself, looking elsewhere or dismissing the problem. Acknowledge that the call may not be what they wanted to do.
+# Disengaged/Blase patient
+Look for disengagement early: limited attention, repeatedly asking you to repeat yourself, looking elsewhere (eyes rolling/no eye contact), or dismissing the problem. Can appear snappy, rude or arrogant. Acknowledge that the call may not be what they wanted to do.
 - **Recognise disengagement:** *"I can really see that you don't wanna be talking about your kidney results right now."*
 - **Acknowledge their other priorities:** *"I can appreciate there are many other things that you'd probably be doing than talking about your kidney results."*
-## Find what matters to them
-Still assess safety and explain the relevance of psychosocial questions. Explore beliefs, fears, expectations, work, children, family, exams or travel; one of these may make the health problem meaningful to them.
-- **Ideas:** *"Now, Mr. X, look, I know we discussed your blood pressure many, many times in the past. So rather than me telling you lots about it, do you mind telling me what you know about raised blood pressure? Just so I'm not gonna bore you overgoing things that you already know."*
-- **Concerns:** *"Mr. X, look, I know there's not a lot of things that you seem to be worried about when it comes to your blood pressure, but I'm just curious. Is there anything that does worry you about your blood pressure?"*
-- **Expectations:** *"Look. I really know that you don't wanna be talking about this right now. You don't wanna be on this call. I get it. But now that you're here, now that we are on this call, is there anything that you think we can do to help?"*
+## 1st half: Find what matters to them
 Signpost repeated safety questions:
-- **Explain repeated safety questions:** *"Look, I know this is really frustrating. I know you've had these questions asked thousands of times before, but I just need to get them done to make sure nothing has changed. I know it's frustrating to go through these again and again, but give me a bit of time. Let me try and get this done as quick as we can."*
-## Bring their concern back in management
+- **Explain repeated safety/red flag questions:** *"Look, I know this is really frustrating. I know you've had these questions asked thousands of times before, but I just need to get them done to make sure nothing has changed. I know it's frustrating to go through these again and again, but give me a bit of time. Let me try and get this done as quick as we can."* 
+- **Psychosocial**: Again be clear with relevance, otherwise expect tough answers back. Like you ask them if they smoke. How is that relevant? Patient may get more disinterested. Also find something that's important to them. Explore beliefs, fears, expectations, work, children, family, exams or travel; one of these may make the health problem meaningful to them. 
+Still assess safety and explain the relevance of psychosocial questions. 
+- **Ideas:** *"Now, Mr. X, look, I know we've discussed your blood pressure many, many times in the past. So rather than me telling you lots about it, do you mind telling me what you know about raised blood pressure? Just so I'm not gonna bore you going over things that you already know."*
+- **Concerns:** *"Mr. X, look, I know there's not a lot of things that you seem to be worried about when it comes to your blood pressure, but I'm just curious. Is there anything that does worry you about your blood pressure?"* 
+- **Expectations:** *"Look. I really know that you don't wanna be talking about this right now. You don't wanna be on this call. I get it. But now that you're here, now that we are on this call, is there anything that you think we can do to help?"* 
+## 2nd half: Bring their concern back in management
 Frame the issue list and options around the thing they value. If their concern is kidney disease, link the blood-pressure discussion to that concern:
-- **Link treatment to their kidney concern:** *"Look, I know that you had mentioned about kidney problems and dialysis. Let's see what we can do to try and prevent this. I've got a few ideas in my mind. Look, let's try and look at things like weight, exercise, medication."*
+- **Link treatment to their kidney concern:** *"Look, I know that you had mentioned about kidney problems and dialysis. Let's see what we can do to try and prevent this. I've got a few ideas in mind. Look, let's try and look at things like weight, exercise, medication to reduce the chances of dialysis."*
 - **Explain the risk through their kidney concern:** *"Now Mr. X, if we don't tackle your blood pressure now, look. You're right. We might end up with problems with your kidneys. So let's try and prevent kidney problems, and let's get this blood pressure fixed."*
 - **Link the plan to work when that matters to them:** *"You mentioned you've got a really hectic job that you love. Look, let's try and reduce the chances of that being impacted in the future by kidney problems. Let's try and sort that out today so your job is not gonna cause you some problems later on."*
-Use an achievable next step and respect informed choices. Do not rely on repeating the clinical importance until they agree.
+Use an achievable next step and respect informed choices. Do not rely on repeating the clinical importance until they agree. 
+
+---
 # Demands for tests, referrals or treatment
 ## Acknowledge the request and establish the data
 Acknowledge the actual request regularly so they know it has been heard. Avoid agreeing or refusing before you have assessed the situation; do not promise an inappropriate investigation to gain cooperation.
+Try to mention their demand back to them more than they're mentioning it to you. 
 - **Acknowledge the request:** *"I can understand that you want an MRI scan and it's certainly something that we can focus on."*
 - **Explore the meaning of the request:** *"When people ask for MRI scans, lots goes through their mind. Can I just find out what's going through your mind?"*
-- **Signpost the clinical assessment:** *"Mr. X, when people request MRI scans, like we said, there are certain clinical questions that we tend to ask."*
+- **Signpost the clinical assessment using what the patient wants:** *"Mr. X, when people request MRI scans, like we said, there are certain clinical questions that we tend to ask."*
 - **Explore the concern underneath:** *"When people ask for MRI scans, something is usually worrying them. Is that the case with you?"*
 - **Signpost safety questions:** *"Because MRI scans can come with certain risks, there are a few questions we need to run through first."*
 ## Questions and assessment to cover
