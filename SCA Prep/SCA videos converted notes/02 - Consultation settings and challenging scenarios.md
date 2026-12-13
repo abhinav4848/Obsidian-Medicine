@@ -104,34 +104,38 @@ The plan should make clear:
 - **Responsibilities:** who is arranging each step?
 - **Review:** when and how will progress be checked?
 # Angry patient
+
 ## Let them finish, then give an early positive response
-Allow the initial account without jumping in with explanations or apologies. Listen for the point at which they invite your response. Then acknowledge the problem and offer something constructive.
-- **Offer help early:** *"Look, I'm really here to help. I'm sure there's something we can sort out by the end."*
+Allow the initial account (just let them vent. Do active listening with hmm and ahh, etc.) without jumping in with explanations or apologies. Listen for the point at which they invite your response. Then acknowledge the problem and offer something constructive. ==Something positive for them to grab onto, that'll help defuse that anger.==
+- **Offer help/positive response early:** *"Look, I'm really here to help. I'm sure there's something we can sort out by the end."*
 - **Acknowledge and offer improvement:** *"I can see there's been a very difficult time. I'm here to see how we can improve things."*
-- **Delayed appointment:** *"By the end of this, we'll have figured out what happened and maybe I can try and look into why you haven't got this appointment come through."*
+	- **Delayed appointment:** *"By the end of this, we'll have figured out what happened and maybe I can try and look into why you haven't got this appointment come through."* 
 Be specific about what you can look into; avoid promising an outcome you cannot establish.
 ## Acknowledge again when frustration rises
+When they're angry, their mood is `elevated`, but try to squeeze in some `shallow` time so you can get some data gathering. Regular reflection or acknowledgement of anger/frustration will show the patient that you're recognising that they're angry. (Otherwise patient will not know that you see their anger)
 - **Acknowledge frustration before questions:** *"I can really see this is frustrating. Just a few questions to see how we can help you."*
 - **Acknowledge renewed frustration:** *"Once again, I can see this is so frustrating. I know these questions you've answered before. Just a couple more to see how I can help you best."*
-- **Swapping chairs:** *"You know what, Mr. X, if I've been waiting for six weeks for an appointment like this and I've been promised a few weeks, I'd be just as annoyed as you."*
+- **Swapping chairs:** *"You know what, Mr. X, if I'd been waiting for six weeks for an appointment like this and I've been promised a few weeks, I'd be just as annoyed as you."*
 - **Acknowledge the importance:** *"You know what, you're right, Mr. X. This is an important issue and I'm really glad that you brought it to our attention. Absolutely, this is something that does need looking into and I'm glad you've come to me about this."*
-## Still obtain the necessary history
-Signpost the questions, especially if they have answered them before.
-- **Explain why you need to repeat the questions:** *"Mr. X, I know you've had a lot of these questions asked before, but I'm just gonna go through very quickly a couple of yes, no questions that can help me to understand what's going on."*
-For a GI presentation, the example questions include:
+## Still obtain the necessary history (incl. Red Flags)
+Signpost the questions, especially if they have answered them before. (We need to get our red flag questions in, after all): 
+- **Explain why you need to repeat the questions:** This will prevent patient from getting more angry as you ask more of these questions. *"Mr. X, I know you've had a lot of these questions asked before, but I'm just gonna go through very quickly... a couple of yes, no questions that can help me to understand what's going on."* 
+For a [[Gastroenterology|GI presentation]], the example questions include:
 - *"Have you lost weight?"*
 - *"Have you had any vomiting?"*
 - *"Have you vomited blood?"*
-These are examples within the relevant red-flag history, rather than a complete GI checklist. Still establish the psychosocial impact and ICE.
+Still establish the psychosocial impact and ICE. 
 ## Apology, resolution and learning
-Apologise for distress or an established error; establish the facts before attributing blame.
+Apologise for distress or an established error
 - **Apologise for the situation:** *"I'm really sorry that you're in this situation."*
 - **Apologise for what they have been through:** *"I'm really sorry that you had to go through all of this."*
-- **Acknowledge limits and investigate:** *"It's really hard for me to comment on what you've said without me having been there. I can see this must have been really difficult. I'll certainly try and find out exactly what happened so we can take it forward."*
-Move towards an agreed resolution without dismissing what happened:
-- **Move towards a resolution:** *"I know this has been really tough for you but let's see how we can resolve it."*
-- **Find a way forward:** *"Gosh, I know it's been really difficult but let's try and find a way to figure this out."*
-Explain what an internal review involves rather than only naming an incident-reporting process:
+- **Acknowledge limits and investigate:** Apologise appropriately. Don't blame others (practice/colleagues/hospital) for things you weren't involved in: *"It's really hard for me to comment on what you've said without me having been there. I can see this must have been really difficult. I'll certainly try and find out exactly what happened so we can take it forward."*
+Move towards an agreed resolution without dismissing what happened. The role player will try to keep going back but you have to take it forward. 
+- **Move towards a resolution:** *"I know this has been really tough for you but let's see how we can resolve it."* 
+- **Find a way forward:** Try to flip it to what we can do about it. If they go back to why, flip it to what can we do about it. If they go back to what was the reason, flip it to what we can do about it. *"Gosh, I know it's been really difficult but let's try and find a way to figure this out."*
+## Patient wants to complain
+If they want to complain: Be open about complaints procedure but don't need to volunteer that. The reason people complain is because they want an answer. If we can get it for them, then they don't need to complain. 
+You should instead actually talk about internal investigation: Explain what an internal review involves rather than only name dropping incident-reporting / SEA process: 
 - **Explain the internal review:** *"You know when these kind of things happen, we don't just ignore them. We try and figure out what's happened. So we're gonna get together as a team. I'll talk to my colleagues, figure out what happened, and we'll see how we can improve things."*
 Agree actions, responsibility and a response time. Be open about the complaints process and support their right to complain. Use boundaries and obtain help if there are threats or abuse.
 # Embarrassed or hesitant patient
