@@ -204,15 +204,14 @@ Explain why the questions are necessary to make the decision or complete an appr
 Discuss other tests only when they could genuinely answer the clinical question better: 
 - **Discuss better-suited investigations (Upselling):** *" An MRI is certainly an option, I agree with you, but sometimes there are other tests, maybe better tests that can actually do the job better in your situation. But for me to figure out if that's the case, I need to ask you a few questions first."* 
 ## Explain the decision and keep helping
-Discuss usefulness, limitations and relevant risks; the answer should follow from the assessment. 
-- **Decline with a reason and a next step:** *"Look, Mr. X, I'm really sorry. I know you want an MRI scan but after discussing things with you, I really don't think that that's the most appropriate step at this point because x y z, but let's see what else we can do to help the situation."*
-Replace **x y z** with the actual reasoning. Offer a positive next step rather than ending at refusal.
-
 Red flags are important if you want to advise against a demand later on: If someone's asking for CT head because of frequent migraine, we need to make sure there's no red flags before we can say no the CT. 
-Similarly, discussing need for an exam may be needed- could work as an intermediate step: *Look, an MRI scan might be needed, but I need to examine you first. I need to check your BP, check your nerves that they're working okay, therefore we need to get you in to do that and then we can chat about the MRI scan. * 
+Similarly, discussing need for an exam may be needed- could work as an intermediate step: *Look, an MRI scan might be needed, but I need to examine you first. I need to check your BP, check your nerves that they're working okay, therefore we need to get you in to do that and then we can chat about the MRI scan.* 
 
-For a tonsillectomy request:
-- **Seek ENT advice:** *"Look I can see this is really important to you. I can see that you really want a referral to get your tonsils taken out. I don't think that's something that would be done but look, let me speak to one of the ENT registrars or ENT consultants just to see what they think."*
+Discuss usefulness, limitations and relevant risks; the answer should follow from the assessment. 
+- **Declining with a reason, and a next step:** *"Look, Mr. X, I'm really sorry. I know you want an MRI scan but after discussing things with you, I really don't think that that's the most appropriate step at this point because x y z, but let's see what else we can do to help the situation."*
+Replace **x y z** with the actual reasoning. You'll get this from good data gathering. Offer a positive next step rather than ending at refusal.
+### Second Opinion
+- **Seek ENT advice:** *"Look I can see this is really important to you. I can see that you really want a referral to get your tonsils taken out. I don't think that's something that would be done but look, let me speak to one of the ENT registrars or ENT consultants just to see what they think."* 
 For an MRI request:
 - **Seek neurological or radiological advice:** *"Mr. X, I really don't think that an MRI scan is necessary here but I can see that you're really keen. Let me maybe speak to one of the neurology doctors or one of the radiology doctors and get a bit of advice from them."*
 Seek advice from someone who can add value to the actual problem; explain the appropriate second-opinion route.
