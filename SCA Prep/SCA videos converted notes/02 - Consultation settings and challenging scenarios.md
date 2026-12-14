@@ -240,23 +240,25 @@ Psychosocial:
 
 Do not assume the reason. Explore a disclosed barrier properly, because it may be something you can help resolve.
 ## Explain the advice and the serious consequence clearly
-State what you recommend and why. Explain the material risks of declining, using the actual concern rather than a vague warning that it could be serious.
-- **State the recommendation:** *"Mr. X, based on our discussion, on the situation, I feel that XYZ is necessary."*
-- **Admission:** *"Mr. X, the reason that we advise admission in this type of situation is that because if it is a stroke, for example, or a heart attack, potentially this could end up being a life threatening situation."*
-- **Treatment for suspected temporal arteritis:** *"The reason that we advise this medication is that if we don't take it, potentially, you could be at risk of permanent vision loss."*
-- **Investigation for a possible bleeding ulcer:** *"Mr. X, the reason that we're advising you to have this test is that if we don't rule out, let's say, a bleeding ulcer, ultimately, it could end up in a potentially life threatening situation."*
+State what you recommend and why. Explain the ULTIMATE risks of declining, using the actual concern rather than a vague warning that it could be serious. Don't use words like *you could die*, or *it could be fatal*.
+- **State the recommendation:** *"Mr. X, based on our discussion, on the situation, I feel that XYZ is necessary."* 
+- **Admission:** *"Mr. X, the reason that we advise admission in this type of situation is that because if it is a stroke, for example, or a heart attack, ==🔴potentially== this could end up being a life threatening situation."*
+- **Treatment for suspected temporal arteritis:** *"The reason that we advise this medication is that if we don't take it, ==🔴potentially==, you could be at risk of permanent vision loss."*
+- **Investigation for a possible bleeding ulcer:** *"Mr. X, the reason that we're advising you to have this test is that if we don't rule out, let's say, a bleeding ulcer, ==ultimately==, it could end up in a ==🔴potentially== life threatening situation."*
 Use the risk that applies to this patient. Check understanding and allow questions.
 ## Respect the decision and find the safest acceptable plan
-- **Keep helping after an informed refusal:** *"You can make that decision, but look, maybe there are other things that we can do in the meantime."*
+If they refuse, and after assessing capacity, you settle on the fact that they're not going, don't keep repeating the ultimate risk. ❌*You understand right? you know right?...*
+
 If capacity is in doubt, assess it for this decision at this time, support communication and apply the relevant national framework. A decision you consider unwise does not itself establish incapacity. Respect an informed, voluntary refusal by an adult with capacity; repeated warnings are not a way to force agreement. [GMC decision making and consent](https://www.gmc-uk.org/professional-standards/decision-making-and-consent).
-- Would discussing it with someone they trust help?
-- **Involve a trusted person:** *"You mentioned your wife had some thoughts about this. Is it worth having a chat with them at this point before you make your final decision?"*
+### Keep helping after an informed refusal:
+==Make sure before you get into negotiation, you get the ultimate risk out first.==
+**Discuss the safest available next step after an informed refusal**: Even when they refuse, don't stop the consultation and say see you later. Rather, find out how you can still help: find the second best option/suggestion/alternative they'll agree to: *"You can make that decision, but look, maybe there are other things that we can do in the meantime."*
 - Who else could look after the parent they care for?
 - Who else could collect the children?
-- Could someone help with the pet, work commitment or transport?
-- Is there a clinically acceptable alternative test, treatment, assessment or review arrangement?
-- **Discuss the safest available next step after an informed refusal:** *"You've got this meeting coming up. Would you go in straight after that, for example, or would you come and see me after that, for example, or could we get you into an urgent clinic, for example?"*
-Address barriers and offer the safest acceptable alternative. Agree specific access, safety-netting and follow-up, document the discussion and obtain urgent advice when capacity or immediate safety is unresolved.
+- Could someone help with the pet, work commitment or transport?: *"You've got this meeting coming up. Would you go in straight after that / would you come and see me after that / could we get you into an urgent clinic?"*
+- Is there a clinically acceptable alternative test, treatment, assessment or review arrangement? 
+- Would discussing it with someone they trust help?: **Involve a trusted person:** *"You mentioned your wife had some thoughts about this. Is it worth having a chat with them at this point before you make your final decision?"*
+Address barriers and offer the safest acceptable alternative. Agree specific access, safety-netting and follow-up, document the discussion and obtain urgent advice when capacity or immediate safety is unresolved. 
 # Bad news and abnormal results
 ## Establish the starting point
 - What has changed since the previous assessment? Recheck relevant red flags without automatically retelling the whole history.
