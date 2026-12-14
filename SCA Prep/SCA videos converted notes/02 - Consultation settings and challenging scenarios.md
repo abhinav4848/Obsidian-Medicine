@@ -208,7 +208,7 @@ Red flags are important if you want to advise against a demand later on: If some
 Similarly, discussing need for an exam may be needed- could work as an intermediate step: *Look, an MRI scan might be needed, but I need to examine you first. I need to check your BP, check your nerves that they're working okay, therefore we need to get you in to do that and then we can chat about the MRI scan.* 
 
 Discuss usefulness, limitations and relevant risks; the answer should follow from the assessment. 
-- **Declining with a reason, and a next step:** *"Look, Mr. X, I'm really sorry. I know you want an MRI scan but after discussing things with you, I really don't think that that's the most appropriate step at this point because x y z, but let's see what else we can do to help the situation."*
+- **Declining with a reason, and a next step:** *"Look, Mr. X, I'm really sorry. I know you want an MRI scan but after discussing things with you, I really don't think that that's the most appropriate step at this point because x y z, but let's see what else we can do to help the situation."* 
 Replace **x y z** with the actual reasoning. You'll get this from good data gathering. Offer a positive next step rather than ending at refusal.
 ### Second Opinion
 - **Seek ENT advice:** *"Look I can see this is really important to you. I can see that you really want a referral to get your tonsils taken out. I don't think that's something that would be done but look, let me speak to one of the ENT registrars or ENT consultants just to see what they think."* 
@@ -217,17 +217,27 @@ For an MRI request:
 Seek advice from someone who can add value to the actual problem; explain the appropriate second-opinion route.
 
 # Refusing recommended care
+- can be refusing treatment, admission, tests, referral
+Your aim is not to change their opinion by the end. 
+**Your aim is to do**: Clear data gathering, be clear about ultimate risk, have an open discussion based on whether they agree to it or don't agree to it. 
 ## Establish the recommendation and the reason for refusal
-- What clinical findings support the recommendation?
-- What does the patient understand about the condition and the proposed treatment, investigation, referral or admission?
-- Are they frightened of a test, hospital, medication or side effect?
-- Have they had an adverse experience, or heard about one in the family?
-- Do they feel well and therefore doubt the diagnosis or need for treatment?
-- Who is at home and what support do they have?
-- Who have they discussed this with?
-- Do they care for a parent, child, another dependent or a pet?
-- Are work, an important meeting, a deadline or financial pressures preventing attendance?
-- Are there travel, holiday, wedding or other commitments?
+Data gathering: 
+- What clinical findings/Red flags support the recommendation?
+Psychosocial: 
+- Home environment: 
+	- What's their support system? (Maybe there's no one around that they've discussed this with, and they're not sure what to do)
+	- Who have they talked to about all of this? (If they mention they've talked to their wife about this, you can bring this in the 2nd half)
+	- Who can you bring back in the 2nd half? (What does your wife think about this?)
+- Practical Aspects: 
+	- Carer for a parent/child/pet. 
+	- Work, important deadlines, finances. 
+	- There's a holiday/wedding/travel coming up.
+- ICE: 
+	- What does the patient understand about the condition and the proposed treatment, investigation, referral or admission?
+	- Are they frightened of a test, hospital, medication or side effect?
+	- Have they had an adverse experience, or heard about one in the family?
+	- Do they feel well and therefore doubt the diagnosis or need for treatment?
+
 Do not assume the reason. Explore a disclosed barrier properly, because it may be something you can help resolve.
 ## Explain the advice and the serious consequence clearly
 State what you recommend and why. Explain the material risks of declining, using the actual concern rather than a vague warning that it could be serious.
