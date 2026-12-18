@@ -31,6 +31,42 @@ Muscles are tender, not weak.
 - The weakness is due to myalgia (pain inhibition i.e. subjective weakness present but not objective weakness). 
 - Pain improves on passive motion of joint. 
 
+> [!tip]- Consultation questions
+> **History**
+> - Pain/aches in upper arms, shoulders, hips and thighs?
+> - Difficulty getting up from a chair or out of bed?
+> - Early morning stiffness? How long does it last (e.g. 1–2 hours)?
+> - Difficulty raising arms above the head due to pain?
+> - Any joint swelling, redness or warmth?
+> - Background of osteoarthritis or other joint problems?
+> - Headaches, temporal tenderness or jaw claudication? (Exclude GCA)
+> - Appetite, weight loss, fever, bowel or bladder changes?
+> - Family history of PMR?
+> - Medication review, particularly statins.
+> - **Additional questions:** Duration and symmetry of symptoms, visual disturbance/diplopia, scalp tenderness, true muscle weakness versus pain-limited movement, fatigue and night sweats.
+>
+> **Examination**
+> - Assess for synovitis.
+> - Assess gait.
+> - Assess range of movement of shoulders and hips.
+> - Assess proximal muscle power.
+>
+> **Blood tests**
+> - CRP
+> - Plasma viscosity (PV)
+> - FBC
+> - U&Es (including eGFR)
+> - Rheumatoid factor
+> - Additional investigations to consider: CK (particularly if on statins), TFTs, LFTs, bone profile and baseline HbA1c.
+>
+> **Management and interpretation**
+> - Review with blood results.
+> - Plasma viscosity is a non-specific marker of inflammation and is not diagnostic of PMR.
+> - Raised CRP alongside a typical clinical presentation supports the diagnosis of PMR and initiation of prednisolone after excluding relevant differentials.
+> - Normal inflammatory markers make PMR less likely but do not completely exclude it.
+> - If inflammatory markers are normal, consider alternative diagnoses, including statin-associated myalgia, and consider temporarily withholding the statin.
+> - If GCA is suspected, initiate urgent management without waiting for blood results.
+
 ## Investigation
 **ESR, [[plasma viscosity]], CRP**
 - Normal inflammatory markers don't rule out PMR. 
