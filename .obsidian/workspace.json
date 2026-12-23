@@ -28,13 +28,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "insomnia.md",
+                "file": "prostate.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "insomnia"
+              "title": "prostate"
             }
           }
         ],
@@ -120,7 +122,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "insomnia.md",
+                "file": "prostate.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -260,7 +262,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "insomnia.md",
+                "file": "prostate.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -292,8 +294,10 @@
   },
   "active": "0ec109ff1edfe067",
   "lastOpenFiles": [
-    "SCA Prep/SCA videos converted notes/02 - Consultation settings and challenging scenarios.md",
+    "incontinence- adult.md",
+    "prostate.md",
     "insomnia.md",
+    "SCA Prep/SCA videos converted notes/02 - Consultation settings and challenging scenarios.md",
     "SCA Prep/SCA videos converted notes/Neurology.md",
     "contraceptives.md",
     "meningioma.md",
@@ -318,8 +322,6 @@
     "SCA Prep/SCA videos converted notes/01c- groundwork- relating to others.md",
     "SCA Prep/SCA videos converted notes/01b- groundwork- management.md",
     "SCA Prep/SCA videos converted notes/01 - SCA consultation skills.md",
-    "SCA Prep/SCA videos converted notes/00 - SCA notes index.md",
-    "SCA Prep/Audiobook Notes/SCA Cases/00 - SCA audiobook notes index.md",
     "Codex/backups/2026-11-22/before-dialogue-italics/sca- consultation keys.txt",
     "Codex/backups/2026-11-22/before-dialogue-italics/Audiobook Notes/SCA Cases/03 - Cardiovascular presentations.txt",
     "Codex/backups/2026-11-22/before-dialogue-italics/Audiobook Notes/SCA Cases/02 - SCA consultation case types.txt",
