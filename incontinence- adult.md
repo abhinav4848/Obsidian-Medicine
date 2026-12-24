@@ -65,6 +65,8 @@ Antimuscarinics
 	- direct spasmolytic effect on the bladder smooth muscle by competitively antagonising the muscarinic receptors on the bladder.
 - tolterodine ([BNF](https://bnf.nice.org.uk/drugs/tolterodine-tartrate/#indications-and-dose))
 - darifenacin ([BNF](https://bnf.nice.org.uk/drugs/darifenacin/))
+- solifenacin
+
 Mirabegron ([[beta adrenergic receptors|beta 3 agonist]]) preferred if concern about anti-ch s/e in elderly/frail. 
 If urodynamic studies say that detrusor overactivity is behind the overactive bladder- Botulinum toxin bladder wall injection. 
 
