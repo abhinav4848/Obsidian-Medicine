@@ -18,18 +18,18 @@ aliases:
 | **Management (Acute Phase)**                                                   | Pain killers (Aspirin, NSAID, PCT)            | [[migraine#treatment\|Treatment]]<br><br>Avoid Triggers                                                                                                                                                                                                                                                   | - 100% O2 for 10 - 20 mins<br>- Sumatriptan (Nasal or s.c.)<br><br>If first time attack -> Refer to specialist as it may require CT to rule out DDx.   |
 | **Prophylaxis<br><br>(first line medication to reduce frequency of symptoms)** | Acupuncture                                   | Beta blockers (Propranolol) > Topiramate (anticonvulsant. [[drugs contraindicated in pregnancy\|Avoid in pregnancy]])<br><br>OCP c/i in migraine with Aura, as it further aggravates the risk of CVA .<br><br>Topiramate also not used in female of childbearing age as prophylaxis. Cuz it's teratogenic | CCB ([[calcium channel blockers\|Verapamil]])  <br>  <br>Avoid [[alcohol]] -> Common trigger.                                                          |
 
-# Headaches
+# Headaches Red flags 🚩
+[NICE- Suspected neurological conditions: recognition and referral](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-children-aged-under-16#headaches-in-children)
 ### Under 4yo
 Refer urgently all children aged under 4 years with headache for neurological assessment.
 ### Under 12yo
 Refer immediately children aged under 12 years with headache for same-day assessment, according to local pathways, if they have any 1 of the following:
-- headache that wakes them at night / present on awakening in the morning
+- if wakes them at night / present on awakening in the morning. 
+- if occurs within 5 days of a head injury
+- if triggered / aggravated by coughing, sneezing or bending down
+- headache with fever and meningism
+- headache + vomiting / ataxia / change in conscious level or pervasive lethargy / squint or failure of upward gaze ('sunsetting').
 - headache that progressively worsens
-- headache triggered or aggravated by coughing, sneezing or bending down
-- headache with fever and features of meningism
-- headache + vomiting / ataxia / change in conscious level or pervasive lethargy
-- headache occurring within 5 days of a head injury
-- headache associated with squint or failure of upward gaze ('sunsetting').
 ### Over 12yo
 # Medication overuse headache
 Consider if symptoms developed or worsened while patient was taking:

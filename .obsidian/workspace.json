@@ -28,7 +28,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "headache.md",
+                "file": "migraine.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -36,21 +36,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "headache"
-            }
-          },
-          {
-            "id": "8fae95e38ca992ae",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://cks.nice.org.uk/topics/headache-assessment/",
-                "title": "Headache - assessment | Health topics A to Z | CKS | NICE",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "Headache - assessment | Health topics A to Z | CKS | NICE"
+              "title": "migraine"
             }
           }
         ],
@@ -137,7 +123,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "headache.md",
+                "file": "migraine.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -277,7 +263,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "headache.md",
+                "file": "migraine.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -310,6 +296,7 @@
   "active": "0ec109ff1edfe067",
   "lastOpenFiles": [
     "migraine.md",
+    "headache.md",
     "prostate.md",
     "incontinence- adult.md",
     "insomnia.md",
@@ -336,7 +323,6 @@
     "SCA Prep/SCA videos converted notes/01a- data gathering.md",
     "SCA Prep/SCA videos converted notes/01c- groundwork- relating to others.md",
     "SCA Prep/SCA videos converted notes/01b- groundwork- management.md",
-    "SCA Prep/SCA videos converted notes/01 - SCA consultation skills.md",
     "Codex/backups/2026-11-22/before-dialogue-italics/sca- consultation keys.txt",
     "Codex/backups/2026-11-22/before-dialogue-italics/Audiobook Notes/SCA Cases/03 - Cardiovascular presentations.txt",
     "Codex/backups/2026-11-22/before-dialogue-italics/Audiobook Notes/SCA Cases/02 - SCA consultation case types.txt",

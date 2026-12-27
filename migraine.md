@@ -8,7 +8,10 @@ Pulsating/throbbing unilateral [[headache]] lasting up to 72 hrs.
 Migraine w/o aura is the MCC of primary headache in children.
 Can be one side. 
 ### Aura
-Typical aura: Transient hemianopic disturbance or a spreading scintillating scotoma ('jagged crescent').
+Aura is characterized by transient focal neurological symptoms (e.g. visual symptoms such as fortification spectra and/or scotoma, speech disturbance, or sensory symptoms such as paraesthesiae) which usually precede, or in some people, accompany the headache.
+
+**Typical aura**: Transient hemianopic disturbance or a spreading scintillating scotoma ('jagged crescent').
+
 Auras may occur with or without headache and:  
 - are fully reversible
 - develop over at least 5 minutes
@@ -33,6 +36,7 @@ but these are very specific subtypes of migraines with additional diagnostic cri
 
 ---
 # Treatment in Adults
+See management flowchart on this page: [NICE CG150- Headaches in over 12s](https://www.nice.org.uk/guidance/cg150)
 ### Acute
 Sumatriptan (Oral if age >18, else nasal) + [[nsaid|NSAID]] (Aspirin 900mg) or PCT.
 - *Triptans to be taken soon after onset of headache, not onset of aura.* ([CKS](https://cks.nice.org.uk/topics/migraine/management/adults/#:~:text=If%20they%20have%20aura%2C%20triptans%20should%20be%20taken%20at%20the%20start%20of%20the%20headache%20and%20not%20at%20the%20start%20of%20the%20aura%20(unless%20the%20aura%20and%20headache%20start%20simultaneously).))
@@ -41,8 +45,13 @@ If not controlled, add non-oral [[metoclopramide]]/prochlorperazine +/- non-oral
 - 'triptan sensations': tingling, heat, tightness (e.g. throat and chest), heaviness, pressure. 
 - contraindications: IHD, Cerebrovascular disease, age > 65yo, hepatic impairment, MAOi (taken in last 2 weeks)
 ### Chronic
-Give prophylaxis if significant impact on QoL. e.g. more than once a week attacks. 
-- Propranolol (Can give if pregnant. Avoid beta-blocker in [[asthma]]) >
+Give prophylaxis if: 
+- significant impact on QoL. e.g. more than once a week attacks, or 
+- Attacks are frequent or prolonged and severe despite appropriate acute treatment.
+- Or the person is at risk of medication overuse headache.
+#### Options: 
+*Don't initiate in primary care to pregnant/breastfeeding/children. Specialist advice is required.* 
+- Propranolol (Avoid beta-blocker in [[asthma]]) >
 - Topiramate (teratogenic & contraceptive failure)
 	- s/e: 
 		- [[p450|Enzyme inducer]].
