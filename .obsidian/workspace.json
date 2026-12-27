@@ -28,7 +28,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "prostate.md",
+                "file": "headache.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -36,7 +36,21 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "prostate"
+              "title": "headache"
+            }
+          },
+          {
+            "id": "8fae95e38ca992ae",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://cks.nice.org.uk/topics/headache-assessment/",
+                "title": "Headache - assessment | Health topics A to Z | CKS | NICE",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "Headache - assessment | Health topics A to Z | CKS | NICE"
             }
           }
         ],
@@ -75,7 +89,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "insomnia",
+                "query": "migraine",
                 "matchingCase": false,
                 "explainSearch": true,
                 "collapseAll": true,
@@ -109,7 +123,8 @@
               "title": "Web history"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "cc0aaf324fadf4fd",
@@ -122,7 +137,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "prostate.md",
+                "file": "headache.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -262,7 +277,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "prostate.md",
+                "file": "headache.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -294,8 +309,9 @@
   },
   "active": "0ec109ff1edfe067",
   "lastOpenFiles": [
-    "incontinence- adult.md",
+    "migraine.md",
     "prostate.md",
+    "incontinence- adult.md",
     "insomnia.md",
     "SCA Prep/SCA videos converted notes/02 - Consultation settings and challenging scenarios.md",
     "SCA Prep/SCA videos converted notes/Neurology.md",
@@ -314,7 +330,6 @@
     "asthma- inhalers.md",
     "asthma- drugs.md",
     "asthma- management 2024.md",
-    "migraine.md",
     "plasma viscosity.md",
     "polymyalgia rheumatica.md",
     "statistics- basics about data.md",
