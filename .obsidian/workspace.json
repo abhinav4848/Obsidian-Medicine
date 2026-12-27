@@ -28,7 +28,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "migraine.md",
+                "file": "headache.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -36,7 +36,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "migraine"
+              "title": "headache"
             }
           }
         ],
@@ -123,7 +123,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "migraine.md",
+                "file": "headache.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -263,7 +263,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "migraine.md",
+                "file": "headache.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",

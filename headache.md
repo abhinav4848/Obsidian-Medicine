@@ -32,6 +32,7 @@ Refer immediately children aged under 12 years with headache for same-day assess
 - headache that progressively worsens
 ### Over 12yo
 # Medication overuse headache
+[CKS- Headache - medication overuse](https://cks.nice.org.uk/topics/headache-medication-overuse/)
 Consider if symptoms developed or worsened while patient was taking:
 - **triptans**, **opioids**, ergots, or combined analgesics (e.g. co-codamol) on >= 10 days a month since at least 3 months 
 - Paracetamol, Aspirin, or an NSAID (any combination) on >= 15 days a month since at least 3 months. 
