@@ -19,7 +19,9 @@ aliases:
 | **Prophylaxis<br><br>(first line medication to reduce frequency of symptoms)** | Acupuncture                                   | Beta blockers (Propranolol) > Topiramate (anticonvulsant. [[drugs contraindicated in pregnancy\|Avoid in pregnancy]])<br><br>OCP c/i in migraine with Aura, as it further aggravates the risk of CVA .<br><br>Topiramate also not used in female of childbearing age as prophylaxis. Cuz it's teratogenic | CCB ([[calcium channel blockers\|Verapamil]])  <br>  <br>Avoid [[alcohol]] -> Common trigger.                                                          |
 
 # Headaches Red flags 🚩
-[NICE- Suspected neurological conditions: recognition and referral](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-children-aged-under-16#headaches-in-children)
+- [NICE NG127- Suspected neurological conditions: recognition and referral <16yo](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-children-aged-under-16#headaches-in-children)
+- [CKS Headache - Red Flags](https://cks.nice.org.uk/topics/headache-assessment/diagnosis/headache-diagnosis/#red-flags)
+- [NICE CG150- Headaches in over 12s: diagnosis and management](https://www.nice.org.uk/guidance/cg150/chapter/Recommendations)
 ### Under 4yo
 Refer urgently all children aged under 4 years with headache for neurological assessment.
 ### Under 12yo
